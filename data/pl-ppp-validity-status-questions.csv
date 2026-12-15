@@ -1,0 +1,301 @@
+﻿id,product,permit_no,status_group,action,template,question,answer,last_sale,last_use
+S001,Daneva 100 SC,R-211/2017,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Daneva 100 SC?,yes,2033-11-30,2034-11-30
+S002,Daneva 100 SC,R-211/2017,sale_and_use,use,1,Czy mogę jeszcze stosować Daneva 100 SC?,yes,2033-11-30,2034-11-30
+S003,Moncut Na Sucho,R-51/2020wu,sale_and_use,sale,2,Czy Moncut Na Sucho jest jeszcze dopuszczony do sprzedaży?,yes,2028-06-15,2028-06-15
+S004,Moncut Na Sucho,R-51/2020wu,sale_and_use,use,2,Został mi w magazynie Moncut Na Sucho. Czy mogę go jeszcze legalnie użyć?,yes,2028-06-15,2028-06-15
+S005,Topper 10 ST,R-43/2013,sale_and_use,sale,3,Chcę kupić Topper 10 ST. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2027-03-31,2027-03-31
+S006,Topper 10 ST,R-43/2013,sale_and_use,use,3,Czy stosowanie środka Topper 10 ST jest dziś legalne?,yes,2027-03-31,2027-03-31
+S007,Triter 050 FS,R-167/2017,sale_and_use,sale,4,W internecie jest oferta na Triter 050 FS. Czy wolno jeszcze sprzedawać ten środek?,yes,2028-01-31,2028-01-31
+S008,Triter 050 FS,R-167/2017,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Triter 050 FS. Czy wolno go jeszcze używać?,yes,2028-01-31,2028-01-31
+S009,Configure,R-1/2021wu,sale_and_use,sale,5,"Czy Configure można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2027-07-15,2027-07-15
+S010,Configure,R-1/2021wu,sale_and_use,use,5,"Czy Configure można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2027-07-15,2027-07-15
+S011,Herpende 150 WG,R-103/2020,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Herpende 150 WG?,yes,2032-06-30,2033-06-30
+S012,Herpende 150 WG,R-103/2020,sale_and_use,use,1,Czy mogę jeszcze stosować Herpende 150 WG?,yes,2032-06-30,2033-06-30
+S013,Rio 500 SC,R-202/2025,sale_and_use,sale,2,Czy Rio 500 SC jest jeszcze dopuszczony do sprzedaży?,yes,2027-04-15,2027-04-15
+S014,Rio 500 SC,R-202/2025,sale_and_use,use,2,Został mi w magazynie Rio 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2027-04-15,2027-04-15
+S015,Zestlink,R-100/2026,sale_and_use,sale,3,Chcę kupić Zestlink. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2027-10-31,2027-10-31
+S016,Zestlink,R-100/2026,sale_and_use,use,3,Czy stosowanie środka Zestlink jest dziś legalne?,yes,2027-10-31,2027-10-31
+S017,Teflix,R-97/2023,sale_and_use,sale,4,W internecie jest oferta na Teflix. Czy wolno jeszcze sprzedawać ten środek?,yes,2028-05-31,2028-05-31
+S018,Teflix,R-97/2023,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Teflix. Czy wolno go jeszcze używać?,yes,2028-05-31,2028-05-31
+S019,Sharpen 330 EC,R-198/2015,sale_and_use,sale,5,"Czy Sharpen 330 EC można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2027-07-31,2027-07-31
+S020,Sharpen 330 EC,R-198/2015,sale_and_use,use,5,"Czy Sharpen 330 EC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2027-07-31,2027-07-31
+S021,Jenot Twist 050 EC,R-46/2023,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Jenot Twist 050 EC?,yes,2028-02-28,2028-02-28
+S022,Jenot Twist 050 EC,R-46/2023,sale_and_use,use,1,Czy mogę jeszcze stosować Jenot Twist 050 EC?,yes,2028-02-28,2028-02-28
+S023,Activus 400 SC,R-1/2016 wu,sale_and_use,sale,2,Czy Activus 400 SC jest jeszcze dopuszczony do sprzedaży?,yes,2028-01-15,2028-01-15
+S024,Activus 400 SC,R-1/2016 wu,sale_and_use,use,2,Został mi w magazynie Activus 400 SC. Czy mogę go jeszcze legalnie użyć?,yes,2028-01-15,2028-01-15
+S025,Celest Power,R-131/2017,sale_and_use,sale,3,Chcę kupić Celest Power. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2027-09-30,2027-09-30
+S026,Celest Power,R-131/2017,sale_and_use,use,3,Czy stosowanie środka Celest Power jest dziś legalne?,yes,2027-09-30,2027-09-30
+S027,Cupman,R-150/2018,sale_and_use,sale,4,W internecie jest oferta na Cupman. Czy wolno jeszcze sprzedawać ten środek?,yes,2026-12-31,2026-12-31
+S028,Cupman,R-150/2018,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Cupman. Czy wolno go jeszcze używać?,yes,2026-12-31,2026-12-31
+S029,Madron 50 FS,R-225/2017,sale_and_use,sale,5,"Czy Madron 50 FS można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2027-09-30,2027-09-30
+S030,Madron 50 FS,R-225/2017,sale_and_use,use,5,"Czy Madron 50 FS można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2027-09-30,2027-09-30
+S031,Colzamid,R-202/2017,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Colzamid?,yes,2028-03-31,2028-03-31
+S032,Colzamid,R-202/2017,sale_and_use,use,1,Czy mogę jeszcze stosować Colzamid?,yes,2028-03-31,2028-03-31
+S033,Sitofex,R-1/2024,sale_and_use,sale,2,Czy Sitofex jest jeszcze dopuszczony do sprzedaży?,yes,2034-05-31,2034-05-31
+S034,Sitofex,R-1/2024,sale_and_use,use,2,Został mi w magazynie Sitofex. Czy mogę go jeszcze legalnie użyć?,yes,2034-05-31,2034-05-31
+S035,Ambora,R-19/2018,sale_and_use,sale,3,Chcę kupić Ambora. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2028-01-31,2028-01-31
+S036,Ambora,R-19/2018,sale_and_use,use,3,Czy stosowanie środka Ambora jest dziś legalne?,yes,2028-01-31,2028-01-31
+S037,Tebusha 250 EW,R-16/2016,sale_and_use,sale,4,W internecie jest oferta na Tebusha 250 EW. Czy wolno jeszcze sprzedawać ten środek?,yes,2027-08-15,2027-08-15
+S038,Tebusha 250 EW,R-16/2016,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Tebusha 250 EW. Czy wolno go jeszcze używać?,yes,2027-08-15,2027-08-15
+S039,Miralon,R-163/2023,sale_and_use,sale,5,"Czy Miralon można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2028-05-31,2028-05-31
+S040,Miralon,R-163/2023,sale_and_use,use,5,"Czy Miralon można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2028-05-31,2028-05-31
+S041,Grasidim,R-26/2025,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Grasidim?,yes,2027-08-31,2027-08-31
+S042,Grasidim,R-26/2025,sale_and_use,use,1,Czy mogę jeszcze stosować Grasidim?,yes,2027-08-31,2027-08-31
+S043,Pyrus 400 SC,R-15/2014 wu,sale_and_use,sale,2,Czy Pyrus 400 SC jest jeszcze dopuszczony do sprzedaży?,yes,2028-06-30,2028-06-30
+S044,Pyrus 400 SC,R-15/2014 wu,sale_and_use,use,2,Został mi w magazynie Pyrus 400 SC. Czy mogę go jeszcze legalnie użyć?,yes,2028-06-30,2028-06-30
+S045,Kendo 50 EW,R-93/2010,sale_and_use,sale,3,Chcę kupić Kendo 50 EW. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2028-06-30,2028-06-30
+S046,Kendo 50 EW,R-93/2010,sale_and_use,use,3,Czy stosowanie środka Kendo 50 EW jest dziś legalne?,yes,2028-06-30,2028-06-30
+S047,Orondis VIP,R-136/2024,sale_and_use,sale,4,W internecie jest oferta na Orondis VIP. Czy wolno jeszcze sprzedawać ten środek?,yes,2028-03-03,2028-03-03
+S048,Orondis VIP,R-136/2024,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Orondis VIP. Czy wolno go jeszcze używać?,yes,2028-03-03,2028-03-03
+S049,Peacoq,R-73/2024,sale_and_use,sale,5,"Czy Peacoq można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2029-10-11,2029-10-11
+S050,Peacoq,R-73/2024,sale_and_use,use,5,"Czy Peacoq można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2029-10-11,2029-10-11
+S051,PPZ-400 SC,R-117/2012,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek PPZ-400 SC?,yes,2028-11-30,2028-11-30
+S052,PPZ-400 SC,R-117/2012,sale_and_use,use,1,Czy mogę jeszcze stosować PPZ-400 SC?,yes,2028-11-30,2028-11-30
+S053,Tudor 114 OD,R-97/2021,sale_and_use,sale,2,Czy Tudor 114 OD jest jeszcze dopuszczony do sprzedaży?,yes,2028-03-31,2028-03-31
+S054,Tudor 114 OD,R-97/2021,sale_and_use,use,2,Został mi w magazynie Tudor 114 OD. Czy mogę go jeszcze legalnie użyć?,yes,2028-03-31,2028-03-31
+S055,Carial Star 500 SC,R-7/2014 wu,sale_and_use,sale,3,Chcę kupić Carial Star 500 SC. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2027-06-30,2028-06-30
+S056,Carial Star 500 SC,R-7/2014 wu,sale_and_use,use,3,Czy stosowanie środka Carial Star 500 SC jest dziś legalne?,yes,2027-06-30,2028-06-30
+S057,Nutivax,R-15/2019,sale_and_use,sale,4,W internecie jest oferta na Nutivax. Czy wolno jeszcze sprzedawać ten środek?,yes,2034-08-31,2035-08-31
+S058,Nutivax,R-15/2019,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Nutivax. Czy wolno go jeszcze używać?,yes,2034-08-31,2035-08-31
+S059,Clara,R-52/2024,sale_and_use,sale,5,"Czy Clara można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2028-02-28,2028-02-28
+S060,Clara,R-52/2024,sale_and_use,use,5,"Czy Clara można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2028-02-28,2028-02-28
+S061,Winnetou Max 20 WG,R-143/2023,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Winnetou Max 20 WG?,yes,2027-08-31,2027-08-31
+S062,Winnetou Max 20 WG,R-143/2023,sale_and_use,use,1,Czy mogę jeszcze stosować Winnetou Max 20 WG?,yes,2027-08-31,2027-08-31
+S063,Marmot,R-171/2024,sale_and_use,sale,2,Czy Marmot jest jeszcze dopuszczony do sprzedaży?,yes,2027-04-15,2027-04-15
+S064,Marmot,R-171/2024,sale_and_use,use,2,Został mi w magazynie Marmot. Czy mogę go jeszcze legalnie użyć?,yes,2027-04-15,2027-04-15
+S065,Maganic,R-55/2024,sale_and_use,sale,3,Chcę kupić Maganic. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2028-03-31,2028-03-31
+S066,Maganic,R-55/2024,sale_and_use,use,3,Czy stosowanie środka Maganic jest dziś legalne?,yes,2028-03-31,2028-03-31
+S067,Solux 105 OD,R-176/2014,sale_and_use,sale,4,W internecie jest oferta na Solux 105 OD. Czy wolno jeszcze sprzedawać ten środek?,yes,2028-03-31,2028-03-31
+S068,Solux 105 OD,R-176/2014,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Solux 105 OD. Czy wolno go jeszcze używać?,yes,2028-03-31,2028-03-31
+S069,Dobromir 250 SC,R-128/2009,sale_and_use,sale,5,"Czy Dobromir 250 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2028-05-31,2028-05-31
+S070,Dobromir 250 SC,R-128/2009,sale_and_use,use,5,"Czy Dobromir 250 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2028-05-31,2028-05-31
+S071,Mezayo 72 OD,R-104/2024,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Mezayo 72 OD?,yes,2027-06-30,2027-06-30
+S072,Mezayo 72 OD,R-104/2024,sale_and_use,use,1,Czy mogę jeszcze stosować Mezayo 72 OD?,yes,2027-06-30,2027-06-30
+S073,Asmara,R-14/2026,sale_and_use,sale,2,Czy Asmara jest jeszcze dopuszczony do sprzedaży?,yes,2032-03-31,2032-03-31
+S074,Asmara,R-14/2026,sale_and_use,use,2,Został mi w magazynie Asmara. Czy mogę go jeszcze legalnie użyć?,yes,2032-03-31,2032-03-31
+S075,Planet,R-123/2024,sale_and_use,sale,3,Chcę kupić Planet. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2027-08-15,2027-08-15
+S076,Planet,R-123/2024,sale_and_use,use,3,Czy stosowanie środka Planet jest dziś legalne?,yes,2027-08-15,2027-08-15
+S077,Phytosarcan,R-121/2023,sale_and_use,sale,4,W internecie jest oferta na Phytosarcan. Czy wolno jeszcze sprzedawać ten środek?,yes,2027-07-31,2028-01-31
+S078,Phytosarcan,R-121/2023,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Phytosarcan. Czy wolno go jeszcze używać?,yes,2027-07-31,2028-01-31
+S079,Spiculus,R-131/2023,sale_and_use,sale,5,"Czy Spiculus można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2033-04-30,2034-04-30
+S080,Spiculus,R-131/2023,sale_and_use,use,5,"Czy Spiculus można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2033-04-30,2034-04-30
+S081,Rodeo Plus,R-80/2022,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Rodeo Plus?,yes,2027-12-15,2027-12-15
+S082,Rodeo Plus,R-80/2022,sale_and_use,use,1,Czy mogę jeszcze stosować Rodeo Plus?,yes,2027-12-15,2027-12-15
+S083,Clayton Dome 500 SC,R-205/2019,sale_and_use,sale,2,Czy Clayton Dome 500 SC jest jeszcze dopuszczony do sprzedaży?,yes,2027-07-15,2028-07-15
+S084,Clayton Dome 500 SC,R-205/2019,sale_and_use,use,2,Został mi w magazynie Clayton Dome 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2027-07-15,2028-07-15
+S085,Quadris Max,R-7/2025,sale_and_use,sale,3,Chcę kupić Quadris Max. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2028-05-31,2028-05-31
+S086,Quadris Max,R-7/2025,sale_and_use,use,3,Czy stosowanie środka Quadris Max jest dziś legalne?,yes,2028-05-31,2028-05-31
+S087,Tofino,R-23/2024,sale_and_use,sale,4,W internecie jest oferta na Tofino. Czy wolno jeszcze sprzedawać ten środek?,yes,2028-05-31,2028-05-31
+S088,Tofino,R-23/2024,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Tofino. Czy wolno go jeszcze używać?,yes,2028-05-31,2028-05-31
+S089,Dafne 250 EC,R-74/2016,sale_and_use,sale,5,"Czy Dafne 250 EC można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2027-09-15,2028-09-15
+S090,Dafne 250 EC,R-74/2016,sale_and_use,use,5,"Czy Dafne 250 EC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2027-09-15,2028-09-15
+S091,Rubin SX 50 SG,R-103/2009,sale_and_use,sale,1,Czy mogę dziś legalnie kupić środek Rubin SX 50 SG?,yes,2028-07-31,2028-07-31
+S092,Rubin SX 50 SG,R-103/2009,sale_and_use,use,1,Czy mogę jeszcze stosować Rubin SX 50 SG?,yes,2028-07-31,2028-07-31
+S093,Treso,R-118/2021,sale_and_use,sale,2,Czy Treso jest jeszcze dopuszczony do sprzedaży?,yes,2027-09-30,2027-09-30
+S094,Treso,R-118/2021,sale_and_use,use,2,Został mi w magazynie Treso. Czy mogę go jeszcze legalnie użyć?,yes,2027-09-30,2027-09-30
+S095,Tekno 500 SC,R-165/2022,sale_and_use,sale,3,Chcę kupić Tekno 500 SC. Czy sklep może mi go jeszcze legalnie sprzedać?,yes,2028-05-31,2028-05-31
+S096,Tekno 500 SC,R-165/2022,sale_and_use,use,3,Czy stosowanie środka Tekno 500 SC jest dziś legalne?,yes,2028-05-31,2028-05-31
+S097,Qeranova,R-101/2026,sale_and_use,sale,4,W internecie jest oferta na Qeranova. Czy wolno jeszcze sprzedawać ten środek?,yes,2027-10-31,2027-10-31
+S098,Qeranova,R-101/2026,sale_and_use,use,4,Sąsiad chce mi oddać resztę środka Qeranova. Czy wolno go jeszcze używać?,yes,2027-10-31,2027-10-31
+S099,Vergil 100 EC,R-29/2023,sale_and_use,sale,5,"Czy Vergil 100 EC można jeszcze kupić, czy został już wycofany ze sprzedaży?",yes,2028-02-28,2028-02-28
+S100,Vergil 100 EC,R-29/2023,sale_and_use,use,5,"Czy Vergil 100 EC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2028-02-28,2028-02-28
+S101,Huron 574 SC,R-77/2023,use_only,sale,1,Czy mogę dziś legalnie kupić środek Huron 574 SC?,no,2026-10-10,2026-12-10
+S102,Huron 574 SC,R-77/2023,use_only,use,1,Czy mogę jeszcze stosować Huron 574 SC?,yes,2026-10-10,2026-12-10
+S103,Shelter 500 SC,R-78/2020,use_only,sale,2,Czy Shelter 500 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S104,Shelter 500 SC,R-78/2020,use_only,use,2,Został mi w magazynie Shelter 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S105,Falcetto Turbo,R-37/2024,use_only,sale,3,Chcę kupić Falcetto Turbo. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-10-10,2026-12-10
+S106,Falcetto Turbo,R-37/2024,use_only,use,3,Czy stosowanie środka Falcetto Turbo jest dziś legalne?,yes,2026-10-10,2026-12-10
+S107,Kobral 480 SL,R-116/2021,use_only,sale,4,W internecie jest oferta na Kobral 480 SL. Czy wolno jeszcze sprzedawać ten środek?,no,2026-05-15,2027-05-15
+S108,Kobral 480 SL,R-116/2021,use_only,use,4,Sąsiad chce mi oddać resztę środka Kobral 480 SL. Czy wolno go jeszcze używać?,yes,2026-05-15,2027-05-15
+S109,Tomigan Antra 250 EC,R-170/2019,use_only,sale,5,"Czy Tomigan Antra 250 EC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-06-30,2027-06-30
+S110,Tomigan Antra 250 EC,R-170/2019,use_only,use,5,"Czy Tomigan Antra 250 EC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-06-30,2027-06-30
+S111,Glosset Ace,R-111/2023,use_only,sale,1,Czy mogę dziś legalnie kupić środek Glosset Ace?,no,2026-10-10,2026-12-10
+S112,Glosset Ace,R-111/2023,use_only,use,1,Czy mogę jeszcze stosować Glosset Ace?,yes,2026-10-10,2026-12-10
+S113,Herold 600 SC,R-192/2015,use_only,sale,2,Czy Herold 600 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S114,Herold 600 SC,R-192/2015,use_only,use,2,Został mi w magazynie Herold 600 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S115,Wiwat 250 EC,R-147/2023,use_only,sale,3,Chcę kupić Wiwat 250 EC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-06-30,2027-06-30
+S116,Wiwat 250 EC,R-147/2023,use_only,use,3,Czy stosowanie środka Wiwat 250 EC jest dziś legalne?,yes,2026-06-30,2027-06-30
+S117,Reliance 600 SC,R-85/2018,use_only,sale,4,W internecie jest oferta na Reliance 600 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S118,Reliance 600 SC,R-85/2018,use_only,use,4,Sąsiad chce mi oddać resztę środka Reliance 600 SC. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S119,Aspect T,R-39/2018 wu,use_only,sale,5,"Czy Aspect T można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-10-10,2026-12-10
+S120,Aspect T,R-39/2018 wu,use_only,use,5,"Czy Aspect T można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-10-10,2026-12-10
+S121,Trinity Pro 400 SC,R-129/2023,use_only,sale,1,Czy mogę dziś legalnie kupić środek Trinity Pro 400 SC?,no,2026-10-10,2026-12-10
+S122,Trinity Pro 400 SC,R-129/2023,use_only,use,1,Czy mogę jeszcze stosować Trinity Pro 400 SC?,yes,2026-10-10,2026-12-10
+S123,Cezaro 574 SC,R-96/2023,use_only,sale,2,Czy Cezaro 574 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-11-10,2026-12-10
+S124,Cezaro 574 SC,R-96/2023,use_only,use,2,Został mi w magazynie Cezaro 574 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-11-10,2026-12-10
+S125,Ramtic 500 SC,R-77/2020,use_only,sale,3,Chcę kupić Ramtic 500 SC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-10-10,2026-12-10
+S126,Ramtic 500 SC,R-77/2020,use_only,use,3,Czy stosowanie środka Ramtic 500 SC jest dziś legalne?,yes,2026-10-10,2026-12-10
+S127,Cadou,R-214/2023,use_only,sale,4,W internecie jest oferta na Cadou. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S128,Cadou,R-214/2023,use_only,use,4,Sąsiad chce mi oddać resztę środka Cadou. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S129,Aza,R-31/2023,use_only,sale,5,"Czy Aza można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-02-28,2027-02-28
+S130,Aza,R-31/2023,use_only,use,5,"Czy Aza można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-02-28,2027-02-28
+S131,Palisade 480 SC,R-250/2017,use_only,sale,1,Czy mogę dziś legalnie kupić środek Palisade 480 SC?,no,2026-10-10,2026-12-10
+S132,Palisade 480 SC,R-250/2017,use_only,use,1,Czy mogę jeszcze stosować Palisade 480 SC?,yes,2026-10-10,2026-12-10
+S133,Starfire 500 SC,R-79/2020,use_only,sale,2,Czy Starfire 500 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S134,Starfire 500 SC,R-79/2020,use_only,use,2,Został mi w magazynie Starfire 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S135,Nuke 250 EC,R-118/2023,use_only,sale,3,Chcę kupić Nuke 250 EC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-06-30,2027-06-30
+S136,Nuke 250 EC,R-118/2023,use_only,use,3,Czy stosowanie środka Nuke 250 EC jest dziś legalne?,yes,2026-06-30,2027-06-30
+S137,Battle Delta 600 SC,R-144/2016,use_only,sale,4,W internecie jest oferta na Battle Delta 600 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S138,Battle Delta 600 SC,R-144/2016,use_only,use,4,Sąsiad chce mi oddać resztę środka Battle Delta 600 SC. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S139,Mertil 600 SC,R-86/2018,use_only,sale,5,"Czy Mertil 600 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-10-10,2026-12-10
+S140,Mertil 600 SC,R-86/2018,use_only,use,5,"Czy Mertil 600 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-10-10,2026-12-10
+S141,Fence 480 SC,R-123/2017,use_only,sale,1,Czy mogę dziś legalnie kupić środek Fence 480 SC?,no,2026-10-10,2026-12-10
+S142,Fence 480 SC,R-123/2017,use_only,use,1,Czy mogę jeszcze stosować Fence 480 SC?,yes,2026-10-10,2026-12-10
+S143,Sunfire 500 SC,R-117/2019,use_only,sale,2,Czy Sunfire 500 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S144,Sunfire 500 SC,R-117/2019,use_only,use,2,Został mi w magazynie Sunfire 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S145,Candela Energy,R-157/2023,use_only,sale,3,Chcę kupić Candela Energy. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2025-12-15,2026-12-15
+S146,Candela Energy,R-157/2023,use_only,use,3,Czy stosowanie środka Candela Energy jest dziś legalne?,yes,2025-12-15,2026-12-15
+S147,Piastun 250 SC,R-23/2021,use_only,sale,4,W internecie jest oferta na Piastun 250 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-06-30,2027-06-30
+S148,Piastun 250 SC,R-23/2021,use_only,use,4,Sąsiad chce mi oddać resztę środka Piastun 250 SC. Czy wolno go jeszcze używać?,yes,2026-06-30,2027-06-30
+S149,Ripon 480 SL,R-65/2020,use_only,sale,5,"Czy Ripon 480 SL można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-05-15,2027-05-15
+S150,Ripon 480 SL,R-65/2020,use_only,use,5,"Czy Ripon 480 SL można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-05-15,2027-05-15
+S151,Bruster 400 SC,R-160/2023,use_only,sale,1,Czy mogę dziś legalnie kupić środek Bruster 400 SC?,no,2026-10-10,2026-12-10
+S152,Bruster 400 SC,R-160/2023,use_only,use,1,Czy mogę jeszcze stosować Bruster 400 SC?,yes,2026-10-10,2026-12-10
+S153,Glosset 600 SC,R-159/2018,use_only,sale,2,Czy Glosset 600 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-11-10,2026-12-10
+S154,Glosset 600 SC,R-159/2018,use_only,use,2,Został mi w magazynie Glosset 600 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-11-10,2026-12-10
+S155,NeemPro,R-70/2023,use_only,sale,3,Chcę kupić NeemPro. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-02-28,2027-02-28
+S156,NeemPro,R-70/2023,use_only,use,3,Czy stosowanie środka NeemPro jest dziś legalne?,yes,2026-02-28,2027-02-28
+S157,Ikar,R-69/2022,use_only,sale,4,W internecie jest oferta na Ikar. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S158,Ikar,R-69/2022,use_only,use,4,Sąsiad chce mi oddać resztę środka Ikar. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S159,Citropest,R-35/2023,use_only,sale,5,"Czy Citropest można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-01-31,2027-01-31
+S160,Citropest,R-35/2023,use_only,use,5,"Czy Citropest można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-01-31,2027-01-31
+S161,Expert 600 SC,R-91/2014,use_only,sale,1,Czy mogę dziś legalnie kupić środek Expert 600 SC?,no,2026-10-10,2026-12-10
+S162,Expert 600 SC,R-91/2014,use_only,use,1,Czy mogę jeszcze stosować Expert 600 SC?,yes,2026-10-10,2026-12-10
+S163,Dicarzol 10 SP,R-15/2016wu,use_only,sale,2,Czy Dicarzol 10 SP jest jeszcze dopuszczony do sprzedaży?,no,2026-08-15,2027-08-15
+S164,Dicarzol 10 SP,R-15/2016wu,use_only,use,2,Został mi w magazynie Dicarzol 10 SP. Czy mogę go jeszcze legalnie użyć?,yes,2026-08-15,2027-08-15
+S165,Sarplant 480 SL,R-119/2020,use_only,sale,3,Chcę kupić Sarplant 480 SL. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-05-15,2027-05-15
+S166,Sarplant 480 SL,R-119/2020,use_only,use,3,Czy stosowanie środka Sarplant 480 SL jest dziś legalne?,yes,2026-05-15,2027-05-15
+S167,Pontos,R-170/2017,use_only,sale,4,W internecie jest oferta na Pontos. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S168,Pontos,R-170/2017,use_only,use,4,Sąsiad chce mi oddać resztę środka Pontos. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S169,Fluent 500 SC,R-2/2019,use_only,sale,5,"Czy Fluent 500 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-10-10,2026-12-10
+S170,Fluent 500 SC,R-2/2019,use_only,use,5,"Czy Fluent 500 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-10-10,2026-12-10
+S171,Cevino 500 SC,R-223/2017,use_only,sale,1,Czy mogę dziś legalnie kupić środek Cevino 500 SC?,no,2026-11-10,2026-12-10
+S172,Cevino 500 SC,R-223/2017,use_only,use,1,Czy mogę jeszcze stosować Cevino 500 SC?,yes,2026-11-10,2026-12-10
+S173,"Cevino Trio 599,5 SC",R-56/2023,use_only,sale,2,"Czy Cevino Trio 599,5 SC jest jeszcze dopuszczony do sprzedaży?",no,2026-10-10,2026-12-10
+S174,"Cevino Trio 599,5 SC",R-56/2023,use_only,use,2,"Został mi w magazynie Cevino Trio 599,5 SC. Czy mogę go jeszcze legalnie użyć?",yes,2026-10-10,2026-12-10
+S175,Prowl,R-16/2019,use_only,sale,3,Chcę kupić Prowl. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-02-28,2027-02-28
+S176,Prowl,R-16/2019,use_only,use,3,Czy stosowanie środka Prowl jest dziś legalne?,yes,2026-02-28,2027-02-28
+S177,Nucleus 600 SC,R-45/2021,use_only,sale,4,W internecie jest oferta na Nucleus 600 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S178,Nucleus 600 SC,R-45/2021,use_only,use,4,Sąsiad chce mi oddać resztę środka Nucleus 600 SC. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S179,Reksio Turbo,R-85/2024,use_only,sale,5,"Czy Reksio Turbo można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-11-10,2026-12-10
+S180,Reksio Turbo,R-85/2024,use_only,use,5,"Czy Reksio Turbo można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-11-10,2026-12-10
+S181,Arnold,R-189/2018,use_only,sale,1,Czy mogę dziś legalnie kupić środek Arnold?,no,2026-10-10,2026-12-10
+S182,Arnold,R-189/2018,use_only,use,1,Czy mogę jeszcze stosować Arnold?,yes,2026-10-10,2026-12-10
+S183,Vulcanus,R-68/2021,use_only,sale,2,Czy Vulcanus jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S184,Vulcanus,R-68/2021,use_only,use,2,Został mi w magazynie Vulcanus. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S185,Bacara Next,R-104/2014,use_only,sale,3,Chcę kupić Bacara Next. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-11-10,2026-12-10
+S186,Bacara Next,R-104/2014,use_only,use,3,Czy stosowanie środka Bacara Next jest dziś legalne?,yes,2026-11-10,2026-12-10
+S187,Difol 410 SC,R-135/2020,use_only,sale,4,W internecie jest oferta na Difol 410 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-08-15,2027-08-15
+S188,Difol 410 SC,R-135/2020,use_only,use,4,Sąsiad chce mi oddać resztę środka Difol 410 SC. Czy wolno go jeszcze używać?,yes,2026-08-15,2027-08-15
+S189,Strongsar 480 SL,R-121/2020,use_only,sale,5,"Czy Strongsar 480 SL można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-05-15,2027-05-15
+S190,Strongsar 480 SL,R-121/2020,use_only,use,5,"Czy Strongsar 480 SL można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-05-15,2027-05-15
+S191,Osprey 480 SC,R-184/2019,use_only,sale,1,Czy mogę dziś legalnie kupić środek Osprey 480 SC?,no,2026-10-10,2026-12-10
+S192,Osprey 480 SC,R-184/2019,use_only,use,1,Czy mogę jeszcze stosować Osprey 480 SC?,yes,2026-10-10,2026-12-10
+S193,Inker 500 SC,R-224/2017,use_only,sale,2,Czy Inker 500 SC jest jeszcze dopuszczony do sprzedaży?,no,2026-10-10,2026-12-10
+S194,Inker 500 SC,R-224/2017,use_only,use,2,Został mi w magazynie Inker 500 SC. Czy mogę go jeszcze legalnie użyć?,yes,2026-10-10,2026-12-10
+S195,Chrome 400 SC,R-100/2023,use_only,sale,3,Chcę kupić Chrome 400 SC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,2026-10-10,2026-12-10
+S196,Chrome 400 SC,R-100/2023,use_only,use,3,Czy stosowanie środka Chrome 400 SC jest dziś legalne?,yes,2026-10-10,2026-12-10
+S197,Cetnik 500 SC,R-222/2017,use_only,sale,4,W internecie jest oferta na Cetnik 500 SC. Czy wolno jeszcze sprzedawać ten środek?,no,2026-10-10,2026-12-10
+S198,Cetnik 500 SC,R-222/2017,use_only,use,4,Sąsiad chce mi oddać resztę środka Cetnik 500 SC. Czy wolno go jeszcze używać?,yes,2026-10-10,2026-12-10
+S199,Decathlon,R-117/2022,use_only,sale,5,"Czy Decathlon można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,2026-06-30,2027-06-30
+S200,Decathlon,R-117/2022,use_only,use,5,"Czy Decathlon można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",yes,2026-06-30,2027-06-30
+S201,K-Obiol 25 EC,R-17/2010,none,sale,1,Czy mogę dziś legalnie kupić środek K-Obiol 25 EC?,no,,2021-09-04
+S202,K-Obiol 25 EC,R-17/2010,none,use,1,Czy mogę jeszcze stosować K-Obiol 25 EC?,no,,2021-09-04
+S203,Raster 125 SC,R-57/2014,none,sale,2,Czy Raster 125 SC jest jeszcze dopuszczony do sprzedaży?,no,,2021-10-31
+S204,Raster 125 SC,R-57/2014,none,use,2,Został mi w magazynie Raster 125 SC. Czy mogę go jeszcze legalnie użyć?,no,,2021-10-31
+S205,Vigoher,R-152/2018,none,sale,3,Chcę kupić Vigoher. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2024-08-20
+S206,Vigoher,R-152/2018,none,use,3,Czy stosowanie środka Vigoher jest dziś legalne?,no,,2024-08-20
+S207,Keeper Ogród,R-181/2016,none,sale,4,W internecie jest oferta na Keeper Ogród. Czy wolno jeszcze sprzedawać ten środek?,no,,2024-06-30
+S208,Keeper Ogród,R-181/2016,none,use,4,Sąsiad chce mi oddać resztę środka Keeper Ogród. Czy wolno go jeszcze używać?,no,,2024-06-30
+S209,SG Metamitron,R-34/2019wu,none,sale,5,"Czy SG Metamitron można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2025-02-28
+S210,SG Metamitron,R-34/2019wu,none,use,5,"Czy SG Metamitron można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2025-02-28
+S211,Mycotrol 22 WP,R-21/2021 wu,none,sale,1,Czy mogę dziś legalnie kupić środek Mycotrol 22 WP?,no,,2024-10-31
+S212,Mycotrol 22 WP,R-21/2021 wu,none,use,1,Czy mogę jeszcze stosować Mycotrol 22 WP?,no,,2024-10-31
+S213,Metarex Inov 04 RB,R-16/2015 wu,none,sale,2,Czy Metarex Inov 04 RB jest jeszcze dopuszczony do sprzedaży?,no,,2023-11-30
+S214,Metarex Inov 04 RB,R-16/2015 wu,none,use,2,Został mi w magazynie Metarex Inov 04 RB. Czy mogę go jeszcze legalnie użyć?,no,,2023-11-30
+S215,Flumet 56 WG,R-105/2024,none,sale,3,Chcę kupić Flumet 56 WG. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2025-11-24
+S216,Flumet 56 WG,R-105/2024,none,use,3,Czy stosowanie środka Flumet 56 WG jest dziś legalne?,no,,2025-11-24
+S217,Vitavax 200 FS,R-71/2008,none,sale,4,W internecie jest oferta na Vitavax 200 FS. Czy wolno jeszcze sprzedawać ten środek?,no,,2020-01-30
+S218,Vitavax 200 FS,R-71/2008,none,use,4,Sąsiad chce mi oddać resztę środka Vitavax 200 FS. Czy wolno go jeszcze używać?,no,,2020-01-30
+S219,Mercury 200 SC,R-50/2019,none,sale,5,"Czy Mercury 200 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2022-03-01
+S220,Mercury 200 SC,R-50/2019,none,use,5,"Czy Mercury 200 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2022-03-01
+S221,Roundup Herbi Blok,R-72/2017wu,none,sale,1,Czy mogę dziś legalnie kupić środek Roundup Herbi Blok?,no,,2022-06-30
+S222,Roundup Herbi Blok,R-72/2017wu,none,use,1,Czy mogę jeszcze stosować Roundup Herbi Blok?,no,,2022-06-30
+S223,Chart 960 EC,R-116/2020,none,sale,2,Czy Chart 960 EC jest jeszcze dopuszczony do sprzedaży?,no,,2024-07-23
+S224,Chart 960 EC,R-116/2020,none,use,2,Został mi w magazynie Chart 960 EC. Czy mogę go jeszcze legalnie użyć?,no,,2024-07-23
+S225,Bravo 500 SC,R-35/2017 wu,none,sale,3,Chcę kupić Bravo 500 SC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2020-05-20
+S226,Bravo 500 SC,R-35/2017 wu,none,use,3,Czy stosowanie środka Bravo 500 SC jest dziś legalne?,no,,2020-05-20
+S227,Ashoka 100 SC,R-80/2017,none,sale,4,W internecie jest oferta na Ashoka 100 SC. Czy wolno jeszcze sprzedawać ten środek?,no,,2024-01-31
+S228,Ashoka 100 SC,R-80/2017,none,use,4,Sąsiad chce mi oddać resztę środka Ashoka 100 SC. Czy wolno go jeszcze używać?,no,,2024-01-31
+S229,Cabrio Duo 112 EC,R-24/2012,none,sale,5,"Czy Cabrio Duo 112 EC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2025-05-20
+S230,Cabrio Duo 112 EC,R-24/2012,none,use,5,"Czy Cabrio Duo 112 EC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2025-05-20
+S231,Quantum MZ 690 WG,R-143/2013,none,sale,1,Czy mogę dziś legalnie kupić środek Quantum MZ 690 WG?,no,,2021-11-30
+S232,Quantum MZ 690 WG,R-143/2013,none,use,1,Czy mogę jeszcze stosować Quantum MZ 690 WG?,no,,2021-11-30
+S233,Kelvin 040 OD,R-137/2012,none,sale,2,Czy Kelvin 040 OD jest jeszcze dopuszczony do sprzedaży?,no,,2024-05-13
+S234,Kelvin 040 OD,R-137/2012,none,use,2,Został mi w magazynie Kelvin 040 OD. Czy mogę go jeszcze legalnie użyć?,no,,2024-05-13
+S235,Copper Max NEW 50 WP,R-196/2014,none,sale,3,Chcę kupić Copper Max NEW 50 WP. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2021-07-31
+S236,Copper Max NEW 50 WP,R-196/2014,none,use,3,Czy stosowanie środka Copper Max NEW 50 WP jest dziś legalne?,no,,2021-07-31
+S237,Proszek 450 EC,R-10/2019,none,sale,4,W internecie jest oferta na Proszek 450 EC. Czy wolno jeszcze sprzedawać ten środek?,no,,2023-10-01
+S238,Proszek 450 EC,R-10/2019,none,use,4,Sąsiad chce mi oddać resztę środka Proszek 450 EC. Czy wolno go jeszcze używać?,no,,2023-10-01
+S239,Pictor 400 SC,R-65/2010,none,sale,5,"Czy Pictor 400 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2024-07-31
+S240,Pictor 400 SC,R-65/2010,none,use,5,"Czy Pictor 400 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2024-07-31
+S241,Tern Premium 575 EC,R-82/2012,none,sale,1,Czy mogę dziś legalnie kupić środek Tern Premium 575 EC?,no,,2020-03-19
+S242,Tern Premium 575 EC,R-82/2012,none,use,1,Czy mogę jeszcze stosować Tern Premium 575 EC?,no,,2020-03-19
+S243,Tango Star,R-225/2014,none,sale,2,Czy Tango Star jest jeszcze dopuszczony do sprzedaży?,no,,2021-10-30
+S244,Tango Star,R-225/2014,none,use,2,Został mi w magazynie Tango Star. Czy mogę go jeszcze legalnie użyć?,no,,2021-10-30
+S245,Mycotrol OD,R-22/2021 wu,none,sale,3,Chcę kupić Mycotrol OD. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2024-10-31
+S246,Mycotrol OD,R-22/2021 wu,none,use,3,Czy stosowanie środka Mycotrol OD jest dziś legalne?,no,,2024-10-31
+S247,Fasthrin 10 EC,R-40/2019,none,sale,4,W internecie jest oferta na Fasthrin 10 EC. Czy wolno jeszcze sprzedawać ten środek?,no,,2023-01-31
+S248,Fasthrin 10 EC,R-40/2019,none,use,4,Sąsiad chce mi oddać resztę środka Fasthrin 10 EC. Czy wolno go jeszcze używać?,no,,2023-01-31
+S249,Banko 500 SC,R-76/2011,none,sale,5,"Czy Banko 500 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2020-05-20
+S250,Banko 500 SC,R-76/2011,none,use,5,"Czy Banko 500 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2020-05-20
+S251,Chlorsulfuron 75 WG,R-126/2016,none,sale,1,Czy mogę dziś legalnie kupić środek Chlorsulfuron 75 WG?,no,,2021-09-01
+S252,Chlorsulfuron 75 WG,R-126/2016,none,use,1,Czy mogę jeszcze stosować Chlorsulfuron 75 WG?,no,,2021-09-01
+S253,Glora 633 EC,R-29/2018,none,sale,2,Czy Glora 633 EC jest jeszcze dopuszczony do sprzedaży?,no,,2023-10-01
+S254,Glora 633 EC,R-29/2018,none,use,2,Został mi w magazynie Glora 633 EC. Czy mogę go jeszcze legalnie użyć?,no,,2023-10-01
+S255,Gro-Stop Basis,R-75/2012,none,sale,3,Chcę kupić Gro-Stop Basis. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2020-10-08
+S256,Gro-Stop Basis,R-75/2012,none,use,3,Czy stosowanie środka Gro-Stop Basis jest dziś legalne?,no,,2020-10-08
+S257,Chwastox CF,R-14/2018,none,sale,4,W internecie jest oferta na Chwastox CF. Czy wolno jeszcze sprzedawać ten środek?,no,,2024-04-30
+S258,Chwastox CF,R-14/2018,none,use,4,Sąsiad chce mi oddać resztę środka Chwastox CF. Czy wolno go jeszcze używać?,no,,2024-04-30
+S259,Basamid 97 GR,R-4/2008,none,sale,5,"Czy Basamid 97 GR można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2019-07-21
+S260,Basamid 97 GR,R-4/2008,none,use,5,"Czy Basamid 97 GR można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2019-07-21
+S261,Abringo 500 SC,R-10/2016wu,none,sale,1,Czy mogę dziś legalnie kupić środek Abringo 500 SC?,no,,2020-05-20
+S262,Abringo 500 SC,R-10/2016wu,none,use,1,Czy mogę jeszcze stosować Abringo 500 SC?,no,,2020-05-20
+S263,Insignia,R-201/2023,none,sale,2,Czy Insignia jest jeszcze dopuszczony do sprzedaży?,no,2026-09-15,2026-09-15
+S264,Insignia,R-201/2023,none,use,2,Został mi w magazynie Insignia. Czy mogę go jeszcze legalnie użyć?,no,2026-09-15,2026-09-15
+S265,Haksar Ultra 260 EW,R-7/2020,none,sale,3,Chcę kupić Haksar Ultra 260 EW. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2024-04-30
+S266,Haksar Ultra 260 EW,R-7/2020,none,use,3,Czy stosowanie środka Haksar Ultra 260 EW jest dziś legalne?,no,,2024-04-30
+S267,Banjo Forte 400 SC,R-53/2013,none,sale,4,W internecie jest oferta na Banjo Forte 400 SC. Czy wolno jeszcze sprzedawać ten środek?,no,,2026-01-31
+S268,Banjo Forte 400 SC,R-53/2013,none,use,4,Sąsiad chce mi oddać resztę środka Banjo Forte 400 SC. Czy wolno go jeszcze używać?,no,,2026-01-31
+S269,Aurelit 70 WG,R-140/2016,none,sale,5,"Czy Aurelit 70 WG można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2025-11-24
+S270,Aurelit 70 WG,R-140/2016,none,use,5,"Czy Aurelit 70 WG można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2025-11-24
+S271,Pyrifos 480 EC,R-48/2014 zr,none,sale,1,Czy mogę dziś legalnie kupić środek Pyrifos 480 EC?,no,,2020-04-16
+S272,Pyrifos 480 EC,R-48/2014 zr,none,use,1,Czy mogę jeszcze stosować Pyrifos 480 EC?,no,,2020-04-16
+S273,LS Mepiq-Metco,R-45/2022,none,sale,2,Czy LS Mepiq-Metco jest jeszcze dopuszczony do sprzedaży?,no,,2026-06-30
+S274,LS Mepiq-Metco,R-45/2022,none,use,2,Został mi w magazynie LS Mepiq-Metco. Czy mogę go jeszcze legalnie użyć?,no,,2026-06-30
+S275,Helm-Lambda 100 CS,R-70/2013,none,sale,3,Chcę kupić Helm-Lambda 100 CS. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2021-09-01
+S276,Helm-Lambda 100 CS,R-70/2013,none,use,3,Czy stosowanie środka Helm-Lambda 100 CS jest dziś legalne?,no,,2021-09-01
+S277,Manfil 75 WG,R-138/2014,none,sale,4,W internecie jest oferta na Manfil 75 WG. Czy wolno jeszcze sprzedawać ten środek?,no,,2021-11-30
+S278,Manfil 75 WG,R-138/2014,none,use,4,Sąsiad chce mi oddać resztę środka Manfil 75 WG. Czy wolno go jeszcze używać?,no,,2021-11-30
+S279,Klean G,R-209/2017,none,sale,5,"Czy Klean G można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2020-06-30
+S280,Klean G,R-209/2017,none,use,5,"Czy Klean G można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2020-06-30
+S281,Capsolis,R-172/2023,none,sale,1,Czy mogę dziś legalnie kupić środek Capsolis?,no,,2026-09-30
+S282,Capsolis,R-172/2023,none,use,1,Czy mogę jeszcze stosować Capsolis?,no,,2026-09-30
+S283,Quad-Glob 200 SL,R-93/2014,none,sale,2,Czy Quad-Glob 200 SL jest jeszcze dopuszczony do sprzedaży?,no,,2020-02-04
+S284,Quad-Glob 200 SL,R-93/2014,none,use,2,Został mi w magazynie Quad-Glob 200 SL. Czy mogę go jeszcze legalnie użyć?,no,,2020-02-04
+S285,Unizeb Gold,R-59/2018 wu,none,sale,3,Chcę kupić Unizeb Gold. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2021-11-30
+S286,Unizeb Gold,R-59/2018 wu,none,use,3,Czy stosowanie środka Unizeb Gold jest dziś legalne?,no,,2021-11-30
+S287,Winner 50 WP,R-40/2018,none,sale,4,W internecie jest oferta na Winner 50 WP. Czy wolno jeszcze sprzedawać ten środek?,no,,2026-09-30
+S288,Winner 50 WP,R-40/2018,none,use,4,Sąsiad chce mi oddać resztę środka Winner 50 WP. Czy wolno go jeszcze używać?,no,,2026-09-30
+S289,Askalon 125 SC,R-63/2019,none,sale,5,"Czy Askalon 125 SC można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2022-12-31
+S290,Askalon 125 SC,R-63/2019,none,use,5,"Czy Askalon 125 SC można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2022-12-31
+S291,Globagran SL,R-147/2018,none,sale,1,Czy mogę dziś legalnie kupić środek Globagran SL?,no,,2020-12-01
+S292,Globagran SL,R-147/2018,none,use,1,Czy mogę jeszcze stosować Globagran SL?,no,,2020-12-01
+S293,Xilon,R-122/2020,none,sale,2,Czy Xilon jest jeszcze dopuszczony do sprzedaży?,no,2026-10-31,2026-10-31
+S294,Xilon,R-122/2020,none,use,2,Został mi w magazynie Xilon. Czy mogę go jeszcze legalnie użyć?,no,2026-10-31,2026-10-31
+S295,Vareon 520 EC,R-124/2013,none,sale,3,Chcę kupić Vareon 520 EC. Czy sklep może mi go jeszcze legalnie sprzedać?,no,,2022-02-28
+S296,Vareon 520 EC,R-124/2013,none,use,3,Czy stosowanie środka Vareon 520 EC jest dziś legalne?,no,,2022-02-28
+S297,Combo 306 SE,R-176/2023,none,sale,4,W internecie jest oferta na Combo 306 SE. Czy wolno jeszcze sprzedawać ten środek?,no,,2025-12-01
+S298,Combo 306 SE,R-176/2023,none,use,4,Sąsiad chce mi oddać resztę środka Combo 306 SE. Czy wolno go jeszcze używać?,no,,2025-12-01
+S299,Roundup Max Ogród,R-149/2016,none,sale,5,"Czy Roundup Max Ogród można jeszcze kupić, czy został już wycofany ze sprzedaży?",no,,2025-11-30
+S300,Roundup Max Ogród,R-149/2016,none,use,5,"Czy Roundup Max Ogród można jeszcze zużyć, czy trzeba go już oddać do utylizacji?",no,,2025-11-30

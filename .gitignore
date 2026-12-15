@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+tools/tectonic*
+/paper/
+data/*.sqlite-*
+# over the size limit of GitHub; kept compressed
+data/pl-ppp-validity-results.sqlite
+data/question-review*.xlsx
+~$*
+.env
