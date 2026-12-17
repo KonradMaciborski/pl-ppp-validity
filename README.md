@@ -45,3 +45,13 @@ Put the keys `OPENAI_API_KEY`, `GEMINI_API_KEY`, and `BLIXILD_API_KEY` in a file
 ```
 
 `agrifact.collect` reads the forum again and `agrifact.screen` selects candidate questions. The forum changes over time and the selected questions are frozen, so use the stored database to repeat the results.
+
+## License
+| Material | License |
+|---|---|
+| Code in `src/` | MIT, see `LICENSE` |
+| Our data: status questions and answers, selection decisions, labels, manual checks, model answers, and scores | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see `LICENSE-DATA` |
+| Forum posts, including the questions quoted from them in the forum and results databases | not covered; the rights remain with their authors |
+| Register files in `data/raw/` and the register entries in the databases | not covered; public information of the Polish ministry responsible for agriculture |
+
+The forum posts are included only so that the study can be replicated.
